@@ -27,12 +27,12 @@ Da die Zusammenarbeit mit den Entwicklern der Cactisoftware sehr gut ist, hoffe 
 
 Die Features:
 
-    Cacti kann nun als Multipoller betrieben werden.
-    Es gibt einen Master der die Hauptarbeit übernimmt.
-    Mehrere Server teilen sich die Arbeit des Pollens.
-    Jedem Device wird ein Pollerserver zugeordnet.
-    Updaten auf eine neue Version ist möglich.
-    Patches könne eingespielt werden.
+* Cacti kann nun als Multipoller betrieben werden.
+* Es gibt einen Master der die Hauptarbeit übernimmt.
+* Mehrere Server teilen sich die Arbeit des Pollens.
+* Jedem Device wird ein Pollerserver zugeordnet.
+* Updaten auf eine neue Version ist möglich.
+* Patches könne eingespielt werden.
 
  
 
