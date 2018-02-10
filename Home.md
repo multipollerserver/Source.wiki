@@ -4,7 +4,7 @@ So das lange angekündigte Plug-In "Multipollerserver" für die Cactiversion 0.2
 
 Dies war 2012 ... mittlerweile ist die Version 0.8.8h fertig und wurde im Juli 2016 veröffentlicht.
 
- 
+ ![](https://photos.google.com/photo/AF1QipMpPtZ-KvAMn1_SX47tI2A9F3rMlSsACxdU-vAg)
 
  
 
