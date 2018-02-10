@@ -55,14 +55,12 @@ Auf dem Pollerserver werden dann nur die Verzeichnisse gemountet und natürlich 
 Somit ist der Aufwand an Hardware am geringsten und die Schwierigkeit der Konfiguration hält sich in Grenzen. Diese Variante ist Ideal um das Plug-In mit wenig Aufwand zu testen.
 
  
-
+![](https://github.com/multipollerserver/pictures/blob/master/vari1.gif)
 Variante 1
 
 ## Small Business-Lösungen:
 
 Bei dieser Variante ist es ideal die
-
- 
 
 * Cacti-HTML Files
 * Cacti-RRD Files
@@ -75,7 +73,7 @@ Die einzelnen Server könne eigene Maschinen sein, die über das Netzwerk an das
 Das System ist erweiterbar solange man genug Server findet.
 
  
-
+![](https://github.com/multipollerserver/pictures/blob/master/vari2.gif)
 Variante 2
 
 ## Profi-Lösung:
@@ -94,9 +92,8 @@ Dies ist meiner Meinung nach die beste Lösung und wird von mir auch erfolgreich
 
  
 
-Variante3
+![](https://github.com/multipollerserver/pictures/blob/master/vari3.gif)
 Variante 3
-
  
 
 Das Plug-In kann mit den Dateien eines bestehenden Cacti weiterarbeiten. Es gehen keine Graphen oder Daten verloren. Wenn das Plug-In wieder deinstalliert wird, gehen ebenfalls keine Graphen verloren.
