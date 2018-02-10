@@ -1,5 +1,6 @@
 Plug-In Multipollerserver für Cacti
 
+![](https://github.com/multipollerserver/pictures/blob/master/cluster.gif)
 So das lange angekündigte Plug-In "Multipollerserver" für die Cactiversion 0.2.1 UNIX ist online! ......
 
 Dies war 2012 ... mittlerweile ist die Version 0.8.8h fertig und wurde im Juli 2016 veröffentlicht.
