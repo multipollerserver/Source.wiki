@@ -4,7 +4,9 @@ So das lange angekündigte Plug-In "Multipollerserver" für die Cactiversion 0.2
 
 Dies war 2012 ... mittlerweile ist die Version 0.8.8h fertig und wurde im Juli 2016 veröffentlicht.
 
-![](https://photos.google.com/share/AF1QipMKjrn895BKq2Whb-EckV8So2U3kNAFZPgdGclWFlAqu2t84UHEiy75dNA48Rad5Q/photo/AF1QipNhTXEWyllFq_9wYD3N0K3XEUm3sd9H4FHsqZGd?key=SGdfQ3c1T2t5VXk1cThpeTVoVVBmME1IallfcXRB)
+![Test](https://photos.google.com/share/AF1QipMKjrn895BKq2Whb-EckV8So2U3kNAFZPgdGclWFlAqu2t84UHEiy75dNA48Rad5Q/photo/AF1QipNhTXEWyllFq_9wYD3N0K3XEUm3sd9H4FHsqZGd?key=SGdfQ3c1T2t5VXk1cThpeTVoVVBmME1IallfcXRB)
+
+
 Die Idee zu diesem Plug-In kam mir Mitte 2010. Ich war auf der Suche nach einer Möglichkeit ein Cacti-Cluster oder auch ein multipolling in Cacti zu ermöglichen. Einer der Gründe war das ich mein System auf mehr als nur einem Server verteilen wollte umso eine schnellere Abarbeitung der Poller Instanzen zu erreichen.
 
 Wenn die Zahl der Sources und der Geräte bei Cacti eine gewisse Größe annimmt, kann es passieren, dass die Pollerzeit von 5 Minuten nicht mehr ausreicht. Gründe dafür können neben der Anzahl der Geräte und Poller Items auch langsam antwortende Geräte sein.
