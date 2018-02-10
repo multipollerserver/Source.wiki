@@ -12,8 +12,8 @@ Um dann auch die Menge an RRD-Files Händeln zu können blieb nur noch die Varia
 
 Es gibt zwei Ansätze um das Plug-In richtig nutzen zu können:
 
-     Die RRD sowie die HTML Dateien auf ein Storage auslagern und dann die beiden Verzeichnisse per NFS an die Server mounten.
-    Wenn man kein Storage zur Verfügung hat, gibt es auch die Möglichkeit auf dem Masterserver die Verzeichnisse per NFS-Server freizugeben.
+* Die RRD sowie die HTML Dateien auf ein Storage auslagern und dann die beiden Verzeichnisse per NFS an die Server mounten.
+* Wenn man kein Storage zur Verfügung hat, gibt es auch die Möglichkeit auf dem Masterserver die Verzeichnisse per NFS-Server freizugeben.
 
 Die Datenbank kann natürlich auch ausgelagert werden (spätestens wenn ein Cluster der Datenbank geplant ist).
 
