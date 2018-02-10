@@ -4,7 +4,7 @@ So das lange angekündigte Plug-In "Multipollerserver" für die Cactiversion 0.2
 
 Dies war 2012 ... mittlerweile ist die Version 0.8.8h fertig und wurde im Juli 2016 veröffentlicht.
 
-![](http://fs5.directupload.net/images/180210/mh3r272m.gif)
+<a href="http://www.directupload.net/file/d/4994/mh3r272m_gif.htm" target="_blank"><img src="http://fs5.directupload.net/images/180210/temp/mh3r272m.gif" border="1" title="Kostenlos Bilder und Fotos hochladen"></a>
 
 
 Die Idee zu diesem Plug-In kam mir Mitte 2010. Ich war auf der Suche nach einer Möglichkeit ein Cacti-Cluster oder auch ein multipolling in Cacti zu ermöglichen. Einer der Gründe war das ich mein System auf mehr als nur einem Server verteilen wollte umso eine schnellere Abarbeitung der Poller Instanzen zu erreichen.
