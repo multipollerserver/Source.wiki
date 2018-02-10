@@ -1,6 +1,7 @@
 Plug-In Multipollerserver für Cacti
 
 ![](https://github.com/multipollerserver/pictures/blob/master/cluster.gif)
+
 So das lange angekündigte Plug-In "Multipollerserver" für die Cactiversion 0.2.1 UNIX ist online! ......
 
 Dies war 2012 ... mittlerweile ist die Version 0.8.8h fertig und wurde im Juli 2016 veröffentlicht.
@@ -41,13 +42,13 @@ Es gibt mehrere Varianten um das Plug-In einzusetzen und sein IT-Umfeld zu Monit
 
  
 
-Privatpersonen und kleine Firmen:
+## Privatpersonen und kleine Firmen:
 
 Bei dieser Variante der ist es ideal auf dem Masterserver einen NFS Server und einen MySQL-Server zu installieren und die folgenden Dateien über NFS freizugeben:
 
-    Cacti-HTML Files
-    Cacti-RRD Files
-    Cacti-Log Files
+* Cacti-HTML Files
+* Cacti-RRD Files
+* Cacti-Log Files
 
 Auf dem Pollerserver werden dann nur die Verzeichnisse gemountet und natürlich muss Spine auf dem System installiert sein.
 
@@ -57,15 +58,15 @@ Somit ist der Aufwand an Hardware am geringsten und die Schwierigkeit der Konfig
 
 Variante 1
 
-Small Business-Lösungen:
+## Small Business-Lösungen:
 
 Bei dieser Variante ist es ideal die
 
  
 
-    Cacti-HTML Files
-    Cacti-RRD Files
-    Cacti-Log Files
+* Cacti-HTML Files
+* Cacti-RRD Files
+* Cacti-Log Files
 
 auf ein Storage auszulagern. Die Ordner werden mit NFS wieder auf den Servern gemountet und die Datenbank auf einen eigenen Server aufspielen. Somit sind die Daten auf allen Pollern dieselben, ein Backup funktioniert wunderbar und ein Update auf eine neue Cactiversion ist somit eigentlich keine große Sache.
 
@@ -77,13 +78,13 @@ Das System ist erweiterbar solange man genug Server findet.
 
 Variante 2
 
-Profi-Lösung:
+## Profi-Lösung:
 
 Für eine perfekte Nutzung des Plug-Ins ist es ideal die
 
-    Cacti-HTML Files
-    Cacti-RRD Files
-    Cacti-Log Files
+* Cacti-HTML Files
+* Cacti-RRD Files
+* Cacti-Log Files
 
 ebenfalls auf ein Storage auszulagern. Die Ordner werden mit NFS wieder auf den Servern gemountet und die Datenbank auf einen eigenen Server aufspielen. Somit sind die Daten auf allen Pollern dieselben, ein Backup funktioniert wunderbar und ein Update auf eine neue Cactiversion ist somit eigentlich keine große Sache.
 
